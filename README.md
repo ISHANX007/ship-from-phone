@@ -82,7 +82,7 @@ APK in Downloads      <--download- (and Telegram, Release)
 
 ## Contributing
 
-Issues and pull requests are welcome. If this helped you ship an app, a star helps other phone-only developers find it.
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. If this helped you ship an app, a star helps other phone-only developers find it.
 
 ## License
 
